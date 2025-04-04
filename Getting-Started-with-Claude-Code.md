@@ -3,7 +3,7 @@
 Adding mobile-mcp to **Claude Code** is easy and should take a couple of minutes.
 
 Steps:
-1. Configure *mobile-mcp* mcp by running this command:
+1. Configure *mobile-mcp* by running this command:
    ```bash
    claude mcp add mobile -- npx -y @mobilenext/mobile-mcp@latest ⁠
    ```
