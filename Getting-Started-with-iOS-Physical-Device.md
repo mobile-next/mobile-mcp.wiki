@@ -30,6 +30,9 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
 
 6. Open `WebDriverAgent.xcodeproj` file with Xcode, and replace the package name with a unique one. You need to have an Apple developer account (You can enroll free as an individual[See here. ](https://developer.apple.com/programs/enroll/)! 
 
+<img width="1137" alt="image" src="https://github.com/user-attachments/assets/14d9d5f0-b46c-4ed1-b388-ec72644ebef7" />
+
+
 7. Now try the prompt `list devices`. You should receive a message saying you have `iPhone` with that udid is available for you.
 
 #### Troubleshooting
