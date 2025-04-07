@@ -30,7 +30,6 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
 
 6. Open `WebDriverAgent.xcodeproj` file with Xcode, and replace the package name with a unique one. You need to have an Apple developer account (You can enroll for free as an individual. [Read more here.](https://developer.apple.com/programs/enroll/).
 
-<img width="1137" alt="image" src="https://github.com/user-attachments/assets/14d9d5f0-b46c-4ed1-b388-ec72644ebef7" />
 
 <img width="1403" alt="image" src="https://github.com/user-attachments/assets/bf75f091-1a33-428b-b00d-033818ff09df" />
 
