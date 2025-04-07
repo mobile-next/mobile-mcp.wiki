@@ -4,7 +4,7 @@ We support iOS running on MacOS through this MCP. This means that you can contro
 
 #### Prerequisites
 
-Before the MCP server can control the iOS, we need to have **WebDriverAgent** running on the device. Also, go-ios is required to be installed.
+Before the MCP server can control the iOS, we need to have **WebDriverAgent** running on the device. Also, go-ios is required to be installed, tunneling and port-forwarding.
 
 1. Install `go-ios` on your host.
    ```
@@ -13,7 +13,11 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
 
 2. Verify that you can see the device by running `ios list`. (see Troubleshooting)
 
-3. Launch **WebDriverAgent**. Here's what needs to be done:
+3. Start tunnel with `ios tunnel start --userspace`
+
+4. Start port forwarding with `ios forward 8100 8100`
+
+5. Launch **WebDriverAgent**. Here's what needs to be done:
    ```bash
    # close WebDriverAgent if you haven't done so already
    git clone --depth 1 https://github.com/appium/WebDriverAgent.git
@@ -23,7 +27,7 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
    xcodebuild -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination 'platform=iOS,id=000000000000000000000000' test
    ```
 
-4. Now try the prompt `list devices`. You should receive a message saying you have `iPhone` with that udid is available for you.
+6. Now try the prompt `list devices`. You should receive a message saying you have `iPhone` with that udid is available for you.
 
 #### Troubleshooting
 
@@ -34,3 +38,6 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
 
 1. When is Linux going to be supported?
   - Very soon. It's a matter of documentation really. Once you get WebDriverAgent running on the device, then it should work for you already.
+
+2. Why do I need to run the tunnel and forwarding myself?
+  - Yes, it's annoying at the moment. This is on the roadmap, the mcp will run these in background for you.
