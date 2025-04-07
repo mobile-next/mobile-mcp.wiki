@@ -23,12 +23,12 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
    git clone --depth 1 https://github.com/appium/WebDriverAgent.git
    cd WebDriverAgent
 
-   # Run 'ios list' to get your UDID for the physical device. 
+   # Run `ios list` to get your UDID for the physical device. 
    # Start WDA as an XCUITest, replace '000000000000000000000000' with your udid.
    xcodebuild -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination 'platform=iOS,id=000000000000000000000000' test
    ```
 
-6. Open 'WebDriverAgent.xcodeproj' file with Xcode, and replace the package name with a unique one. You need to have an Apple developer account (You can enroll free as an individual[See here. ](https://developer.apple.com/programs/enroll/)! 
+6. Open `WebDriverAgent.xcodeproj` file with Xcode, and replace the package name with a unique one. You need to have an Apple developer account (You can enroll free as an individual[See here. ](https://developer.apple.com/programs/enroll/)! 
 
 7. Now try the prompt `list devices`. You should receive a message saying you have `iPhone` with that udid is available for you.
 
