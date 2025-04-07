@@ -1,1 +1,1 @@
-From Mobile Next: Building future of mobile development
+From [Mobile Next](https://github.com/mobile-next/): We are building the future of mobile development
