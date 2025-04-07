@@ -1,4 +1,4 @@
-#### Getting Started with iOS
+#### Getting Started with iOS Physical device
 
 We support iOS running on MacOS through this MCP. This means that you can control a simulated iOS device, by prompting the agent to do actions on your behalf, like chatting on WhatsApp. 
 
