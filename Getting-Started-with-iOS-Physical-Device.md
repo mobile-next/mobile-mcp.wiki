@@ -32,6 +32,8 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
 
 <img width="1137" alt="image" src="https://github.com/user-attachments/assets/14d9d5f0-b46c-4ed1-b388-ec72644ebef7" />
 
+<img width="1403" alt="image" src="https://github.com/user-attachments/assets/bf75f091-1a33-428b-b00d-033818ff09df" />
+
 
 7. Now try the prompt `list devices`. You should receive a message saying you have `iPhone` with that udid is available for you.
 
