@@ -5,6 +5,7 @@
     * [Claude Code](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Claude-Code)
     * [Claude Desktop](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Claude-Desktop)
     * [Cursor](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Cursor)
+    * [Windsurf](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Windsurf)
   * Supported Targets
     * [iOS Physical Device](/mobile-next/mobile-mcp/wiki/Getting-Started-with-iOS-Physical-Device)
     * [iOS Simulator](/mobile-next/mobile-mcp/wiki/Getting-Started-with-iOS-Simulators)
