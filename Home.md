@@ -1,8 +1,7 @@
 # Welcome to the Mobile MCP wiki! 📱 🚀
+MCP server for Mobile Development and Automation from Mobile Next
 
 ## 👉👉 Check the table of contents on the right side 👉👉
-
-Mobile Next - MCP server for Mobile Development and Automation. 
 
 This is a Model Context Protocol (MCP) server that enables scalable mobile automation, development through a platform-agnostic interface, eliminating the need for distinct iOS or Android knowledge. 
 
