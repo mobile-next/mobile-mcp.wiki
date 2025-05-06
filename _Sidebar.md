@@ -10,5 +10,5 @@
   * Supported Targets
     * [iOS Physical Device](/mobile-next/mobile-mcp/wiki/Getting-Started-with-iOS-Physical-Device)
     * [iOS Simulator](/mobile-next/mobile-mcp/wiki/Getting-Started-with-iOS-Simulators)
-    * [Android Physical Device](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Android)
+    * [Android Physical Device](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Android-Physical-Device)
     * [Android Emulator](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Android-Emulator)
