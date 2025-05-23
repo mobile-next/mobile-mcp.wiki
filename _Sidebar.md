@@ -1,6 +1,8 @@
 * [Home](/mobile-next/mobile-mcp/wiki/)
 * [FAQ](/mobile-next/mobile-mcp/wiki/faq)
+
 * Documentation
+  * [Prompt Examples](/mobile-next/mobile-mcp/wiki/Prompt-Example-repo-list)
   * Getting Started
     * [Cline](/mobile-next/mobile-mcp/wiki/Cline)
     * [Claude Code](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Claude-Code)
