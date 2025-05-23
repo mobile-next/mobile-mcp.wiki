@@ -2,6 +2,7 @@
 * [FAQ](/mobile-next/mobile-mcp/wiki/faq)
 * Documentation
   * Getting Started
+    * [Cline](/mobile-next/mobile-mcp/wiki/Cline)
     * [Claude Code](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Claude-Code)
     * [Claude Desktop](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Claude-Desktop)
     * [Cursor](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Cursor)
