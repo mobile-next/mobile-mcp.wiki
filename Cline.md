@@ -1,10 +1,11 @@
 How to setup Mobile Next - Mobile MCP with Cline: 
 
-1. Install Cline
-2. Click on manage MCP Servers
-3. On the MCP modal, click settings icon
-4. Click Configure MCP Server
-5. Add the following JSON to the settings file
+1. Install Cline extension to your IDE of your choice
+2. Open Cline
+3. Click on manage MCP Servers
+4. On the MCP modal, click settings icon
+5. Click Configure MCP Server
+6. Add the following JSON to the settings file
 
 ```json
 {
