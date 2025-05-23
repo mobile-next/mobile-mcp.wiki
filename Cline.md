@@ -26,7 +26,7 @@ After configuring the MCP in cline you can see all the commands and tools it can
 
 Demo:
 
-https://github.com/user-attachments/assets/306507c6-3df9-4fd4-a510-14c4104de468
+https://www.youtube.com/watch?v=OYuJrKQSAok
 
 
 - 
