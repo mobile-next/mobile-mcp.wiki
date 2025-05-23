@@ -23,3 +23,10 @@ How to setup Mobile Next - Mobile MCP with Cline:
 After configuring the MCP in cline you can see all the commands and tools it can execute:
 <img width="1087" alt="image" src="https://github.com/user-attachments/assets/1165210f-7fb4-45b5-bfe3-8dbfad0062b2" />
 
+
+Demo:
+
+https://github.com/user-attachments/assets/306507c6-3df9-4fd4-a510-14c4104de468
+
+
+- 
