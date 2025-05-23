@@ -1,6 +1,5 @@
 * [Home](/mobile-next/mobile-mcp/wiki/)
 * [FAQ](/mobile-next/mobile-mcp/wiki/faq)
-
 * Documentation
   * [Prompt Examples](/mobile-next/mobile-mcp/wiki/Prompt-Example-repo-list)
   * Getting Started
