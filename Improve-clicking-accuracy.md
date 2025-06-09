@@ -1,3 +1,9 @@
+## TL;DR
+
+- When clicking on elements, try making your LLM use `mobile_list_elements_on_screen` tool.  
+- If you are building something stable, use `identifier` when telling LLM what element to click on.
+- Screenshots should be last resort, as current models are incapable of exact recognition of boundaries.
+
 ## Overview
 
 LLMs are terrific at understanding unstructured data. That could be a list of elements on screen, and that could be a screenshot. LLMs that can do image recognition as well (including OpenAI, Claude, Gemini) are able to explain what's on screen.
@@ -19,15 +25,6 @@ When automating using `mobile-mcp`, make sure your prompt allows LLM to understa
 ### Option 2: Using screenshot
 
 Sometimes the developer of the app didn't add accessibility hints (identifiers) for the elements you're interested in interacting with. While LLM like Claude, Gemini and OpenAI are capable of recognizing the right element, they often fail giving the exact coordinates within the screenshot. Furthermore, prompting it multiple times for `Get the screen boundaries of the LIKE image` might give you different results on each call.
-
-## Conclusion 
-
-TL;DR version:
-
-- When clicking on elements, try making your LLM use `mobile_list_elements_on_screen` tool.  
-- If you are building something stable, use `identifier` when telling LLM what element to click on.
-- Screenshots should be last resort, as current models are incapable of exact recognition of boundaries.
-
 
 
 
