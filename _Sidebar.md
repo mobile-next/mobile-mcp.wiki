@@ -9,6 +9,7 @@
     * [Cursor](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Cursor)
     * [Windsurf](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Windsurf)
     * [Android Studio](/mobile-next/mobile-mcp/wiki/Android-Studio)
+    * [Using SSE Transport](/mobile-next/mobile-mcp/wiki/Using-SSE-Transport)
 * Supported Targets
   * [iOS Physical Device](/mobile-next/mobile-mcp/wiki/Getting-Started-with-iOS-Physical-Device)
   * [iOS Simulator](/mobile-next/mobile-mcp/wiki/Getting-Started-with-iOS-Simulators)
