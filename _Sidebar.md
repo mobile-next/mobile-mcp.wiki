@@ -17,4 +17,4 @@
   * [Android Emulator](/mobile-next/mobile-mcp/wiki/Getting-Started-with-Android-Emulator)  
 * Troubleshooting
   * [Improve clicking accuracy](/mobile-next/mobile-mcp/wiki/Improve-clicking-accuracy)
-  * [Sending UTF8 keys in Android 日本語](/mobile-next/mobile-mcp/wiki/Sending-UTF%E2%80%908-Keys-in-Android)
+  * [Sending UTF8 keys in Android](/mobile-next/mobile-mcp/wiki/Sending-UTF%E2%80%908-Keys-in-Android)
