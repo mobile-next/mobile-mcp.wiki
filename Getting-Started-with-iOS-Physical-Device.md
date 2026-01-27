@@ -13,28 +13,28 @@ Before the MCP server can control the iOS, we need to have **WebDriverAgent** ru
 
 2. Verify that you can see the device by running `ios list`. (see Troubleshooting)
 
-3. Start tunnel with `ios tunnel start --userspace`
+3. Start tunnel with `ios tunnel start --userspace`, keep this terminal open.
 
-4. Start port forwarding with `ios forward 8100 8100`
+4. Start port forwarding with `ios forward 8100 8100`, keep this terminal open.
 
-5. Launch **WebDriverAgent**. Here's what needs to be done:
+5. Clone WebDriverAgent repo (if you haven't already):
    ```bash
-   # close WebDriverAgent if you haven't done so already
    git clone --depth 1 https://github.com/appium/WebDriverAgent.git
    cd WebDriverAgent
-
-   # Run `ios list` to get your UDID for the physical device. 
-   # Start WDA as an XCUITest, replace '000000000000000000000000' with your udid.
-   xcodebuild -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination 'platform=iOS,id=000000000000000000000000' test
+   open WebDriverAgent.xcodeproj
    ```
 
-6. Open `WebDriverAgent.xcodeproj` file with Xcode, and replace the package name with a unique one. You need to have an Apple developer account (You can enroll for free as an individual. [Read more here.](https://developer.apple.com/programs/enroll/).
-
+6. Open `WebDriverAgent.xcodeproj` file with Xcode, and replace the Bundle Identifier with a unique one. You need to have an Apple developer account (You can enroll for free as an individual. [Read more here.](https://developer.apple.com/programs/enroll/)). Once done, click on **"Test"**.
 
 <img width="1403" alt="image" src="https://github.com/user-attachments/assets/bf75f091-1a33-428b-b00d-033818ff09df" />
 
+7. Now try the prompt `list elements on my ios device`. It should detect the iOS device, connect to WebdriverAgent and report back what's available on screen.
 
-7. Now try the prompt `list devices`. You should receive a message saying you have `iPhone` with that udid is available for you.
+You may also start the test from command line using: 
+``` bash
+   # Start WDA as an XCUITest, replace '000000000000000000000000' with your udid.
+   xcodebuild -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination 'platform=iOS,id=000000000000000000000000' test
+```
 
 #### Troubleshooting
 
